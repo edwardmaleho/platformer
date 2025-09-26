@@ -19,6 +19,7 @@
 #define PLAYER_UP 2
 #define PLAYER_STOP_LEFT 3
 #define PLAYER_STOP_RIGHT 4
+#define PLAYER_DOWN 5
 
 #define GRAVITY 1
 

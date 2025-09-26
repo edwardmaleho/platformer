@@ -29,6 +29,9 @@ void player_action(Player *player, int action) {
                 player->on_ground = false;
             }
             break;
+        case PLAYER_DOWN:
+            if (player->on_ground == false)
+                 player->vy = JUMP_VELOCITY;
         case PLAYER_STOP_LEFT:
             if (player->vx < 0)
                 player->vx = 0;

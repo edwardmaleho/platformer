@@ -29,6 +29,8 @@ void key_event(Player *player) {
                 if (e.key.keysym.sym == SDLK_UP) {
                     player_action(player, PLAYER_UP);
                 }
+                if (e.key.keysym.sym == SDLK_DOWN)
+                    player_action(player, PLAYER_DOWN);
             }
             if (e.type == SDL_KEYUP) {
                 if (e.key.keysym.sym == SDLK_LEFT) {
